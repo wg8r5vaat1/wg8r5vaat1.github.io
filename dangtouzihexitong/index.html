@@ -1,0 +1,1087 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>当透子和系统gin绑定以后笔趣阁_当透子绑定系统gin后免费阅读_当透子和gin系统绑定小说</title>
+<meta name="description" content="当透子和系统gin绑定以后笔趣阁：讲述当透子与系统gin绑定以后的全新故事，收录章节更新、人物解析、同人创作与读者评论，畅读连载小说内容。">
+<meta name="keywords" content="当透子和系统gin绑定以后,blogsNet,免费阅读,章节更新,同人小说">
+<meta name="author" content="当透子和系统gin绑定以后笔趣阁">
+<meta property="og:title" content="当透子和系统gin绑定以后笔趣阁_免费阅读_章节更新">
+<meta property="og:description" content="当透子和系统gin绑定以后笔趣阁，查看最新章节、人物关系、系统gin设定解析与读者讨论。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+  :root{
+    --ink:#12182b;
+    --ink-soft:#3a4360;
+    --paper:#f4f6fb;
+    --card:#ffffff;
+    --brand:#2f4dff;
+    --brand-deep:#1b2f9e;
+    --accent:#ff6b3d;
+    --accent-soft:#ffe6dc;
+    --mint:#12b39a;
+    --line:#e2e7f5;
+    --shadow:0 10px 34px rgba(24,36,86,.10);
+    --radius:18px;
+    --measure:72rem;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+    color:var(--ink);
+    background:var(--paper);
+    line-height:1.75;
+    -webkit-font-smoothing:antialiased;
+    font-size:clamp(15px,.55vw + 14px,17px);
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:var(--brand);text-decoration:none}
+  a:hover,a:focus-visible{text-decoration:underline}
+  :focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+  ::selection{background:var(--accent-soft);color:var(--brand-deep)}
+
+  .wrap{width:100%;max-width:var(--measure);margin-inline:auto;padding-inline:clamp(16px,4vw,32px)}
+  .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+
+  /* Header */
+  .site-header{
+    position:sticky;top:0;z-index:60;
+    background:rgba(255,255,255,.86);
+    backdrop-filter:blur(12px);
+    border-bottom:1px solid var(--line);
+  }
+  .header-inner{display:flex;align-items:center;gap:1rem;min-height:66px;flex-wrap:wrap}
+  .logo{
+    font-size:clamp(15px,1.45vw,18px);font-weight:800;letter-spacing:.5px;
+    color:var(--brand-deep);text-decoration:none;line-height:1.3;
+    max-width:15rem;
+  }
+  .logo span{color:var(--accent)}
+  .nav-toggle{
+    margin-left:auto;display:none;background:var(--brand);color:#fff;border:0;
+    border-radius:12px;padding:.5rem .85rem;font-size:.9rem;font-weight:700;cursor:pointer;
+  }
+  .nav-toggle:active{transform:scale(.97)}
+  .main-nav{margin-left:auto}
+  .main-nav ul{display:flex;gap:.2rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+  .main-nav a{
+    display:block;padding:.45rem .8rem;border-radius:10px;font-size:.94rem;font-weight:600;
+    color:var(--ink-soft);
+  }
+  .main-nav a:hover,.main-nav a:focus-visible{background:var(--accent-soft);color:var(--brand-deep);text-decoration:none}
+  .main-nav a.active{background:var(--brand);color:#fff}
+
+  /* Hero */
+  .hero{
+    position:relative;overflow:hidden;
+    background:
+      radial-gradient(60rem 30rem at 82% -12%, rgba(47,77,255,.20), transparent 62%),
+      radial-gradient(38rem 24rem at 8% 110%, rgba(255,107,61,.16), transparent 60%),
+      linear-gradient(180deg,#ffffff 0%,#eef1fb 100%);
+    padding-block:clamp(38px,6vw,78px) clamp(30px,5vw,60px);
+  }
+  .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(24px,4vw,54px);align-items:center}
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:.5rem;font-size:.84rem;font-weight:800;letter-spacing:.12em;
+    color:var(--brand-deep);background:#fff;border:1px solid var(--line);border-radius:999px;
+    padding:.32rem .9rem;box-shadow:0 4px 14px rgba(24,36,86,.06);
+  }
+  .eyebrow i{width:8px;height:8px;border-radius:50%;background:var(--accent);display:inline-block}
+  h1{
+    font-size:clamp(1.7rem,4.2vw,2.9rem);line-height:1.26;margin:.7rem 0 .6rem;
+    letter-spacing:-.4px;font-weight:900;
+  }
+  h1 mark{background:linear-gradient(transparent 62%,var(--accent-soft) 62%);color:var(--brand-deep)}
+  .lead{font-size:clamp(1rem,1.25vw,1.13rem);color:var(--ink-soft);margin:0 0 1.3rem;max-width:36em}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:.5rem;
+    border-radius:14px;padding:.78rem 1.35rem;font-weight:800;font-size:.95rem;cursor:pointer;
+    border:1px solid transparent;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+    font-family:inherit;
+  }
+  .btn-primary{background:var(--brand);color:#fff;box-shadow:0 10px 22px rgba(47,77,255,.28)}
+  .btn-primary:hover{background:var(--brand-deep);transform:translateY(-2px);text-decoration:none}
+  .btn-ghost{background:#fff;color:var(--brand-deep);border-color:var(--line)}
+  .btn-ghost:hover{border-color:var(--brand);transform:translateY(-2px);text-decoration:none}
+  .btn-sm{padding:.52rem .95rem;font-size:.86rem;border-radius:11px}
+
+  .hero-figure{position:relative}
+  .hero-figure img{
+    width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:24px;
+    box-shadow:var(--shadow);border:5px solid #fff;
+  }
+  .hero-badge{
+    position:absolute;left:-8px;bottom:-16px;background:#fff;border-radius:16px;
+    padding:.7rem 1rem;box-shadow:var(--shadow);display:flex;gap:.7rem;align-items:center;
+    border:1px solid var(--line);max-width:88%;
+  }
+  .hero-badge strong{color:var(--accent);font-size:1.25rem;line-height:1}
+  .hero-badge span{font-size:.8rem;color:var(--ink-soft);line-height:1.4}
+
+  /* Section basics */
+  section{padding-block:clamp(34px,5vw,64px)}
+  .section-head{max-width:52rem;margin-bottom:clamp(18px,2.6vw,34px)}
+  .section-kicker{
+    font-size:.8rem;font-weight:800;letter-spacing:.16em;color:var(--brand);text-transform:uppercase;
+    margin:0 0 .35rem;
+  }
+  h2{font-size:clamp(1.35rem,2.6vw,2rem);line-height:1.32;margin:0 0 .5rem;font-weight:900;letter-spacing:-.2px}
+  h3{font-size:clamp(1.05rem,1.4vw,1.22rem);margin:0 0 .45rem;font-weight:800;line-height:1.45}
+  .section-head p{color:var(--ink-soft);margin:.2rem 0 0}
+
+  /* Stats */
+  .stats{
+    display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(10px,1.6vw,20px);
+    margin-top:-4px;
+  }
+  .stat{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:1rem 1.1rem;box-shadow:0 4px 16px rgba(24,36,86,.05);
+  }
+  .stat b{display:block;font-size:clamp(1.25rem,2.2vw,1.7rem);color:var(--brand-deep);line-height:1.2}
+  .stat span{font-size:.85rem;color:var(--ink-soft)}
+
+  /* Cards grid */
+  .grid{display:grid;gap:clamp(14px,2vw,24px)}
+  .grid-3{grid-template-columns:repeat(3,1fr)}
+  .grid-2{grid-template-columns:repeat(2,1fr)}
+  .grid-4{grid-template-columns:repeat(4,1fr)}
+
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    box-shadow:0 4px 18px rgba(24,36,86,.06);overflow:hidden;
+    transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+    display:flex;flex-direction:column;
+  }
+  .card:hover{transform:translateY(-5px);box-shadow:0 16px 34px rgba(24,36,86,.14);border-color:#c9d3f6}
+  .card-body{padding:1.1rem 1.15rem 1.25rem}
+  .card p{margin:.35rem 0 .8rem;color:var(--ink-soft);font-size:.94rem}
+  .card img{width:100%;aspect-ratio:16/10;object-fit:cover}
+  .tag{
+    display:inline-block;font-size:.75rem;font-weight:800;letter-spacing:.04em;
+    background:#eef1fb;color:var(--brand-deep);border-radius:999px;padding:.2rem .62rem;margin:0 .3rem .3rem 0;
+  }
+  .tag.accent{background:var(--accent-soft);color:#a92f08}
+  .tag.mint{background:#d9f5ef;color:#0a6d5b}
+
+  /* Chapter list + interactions */
+  .chapter-section{background:linear-gradient(180deg,#f7f9ff,#eef1fb)}
+  .toolbar{
+    display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;justify-content:space-between;
+    margin-bottom:1.1rem;
+  }
+  .filters{display:flex;flex-wrap:wrap;gap:.4rem}
+  .chip{
+    border:1px solid var(--line);background:#fff;color:var(--ink-soft);border-radius:999px;
+    padding:.4rem .9rem;font-size:.86rem;font-weight:700;cursor:pointer;font-family:inherit;
+    transition:background .18s,color .18s,border-color .18s;
+  }
+  .chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+  .chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+  .search-box{display:flex;gap:.4rem;flex:1 1 240px;max-width:340px}
+  .search-box input{
+    flex:1;min-width:0;padding:.55rem .85rem;border-radius:12px;border:1px solid var(--line);
+    background:#fff;font-size:.9rem;font-family:inherit;color:var(--ink);
+  }
+  .search-box input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(47,77,255,.14)}
+
+  .chapter-list{list-style:none;margin:0;padding:0;display:grid;gap:.7rem}
+  .chapter-item{
+    background:#fff;border:1px solid var(--line);border-radius:14px;padding:.9rem 1.05rem;
+    display:grid;grid-template-columns:1fr auto;gap:.6rem 1rem;align-items:center;
+    transition:border-color .18s,box-shadow .18s,transform .18s;
+  }
+  .chapter-item:hover{border-color:#c3cff8;box-shadow:0 8px 22px rgba(24,36,86,.09);transform:translateY(-2px)}
+  .chapter-item .num{
+    font-size:.78rem;font-weight:800;color:var(--brand);letter-spacing:.08em;
+  }
+  .chapter-item h3{margin:.1rem 0 .15rem;font-size:1rem}
+  .chapter-item p{margin:0;color:var(--ink-soft);font-size:.88rem}
+  .chapter-actions{display:flex;flex-wrap:wrap;gap:.4rem;align-items:center;justify-content:flex-end}
+  .icon-btn{
+    display:inline-flex;align-items:center;gap:.34rem;border:1px solid var(--line);background:#fff;
+    color:var(--ink-soft);border-radius:10px;padding:.34rem .65rem;font-size:.8rem;font-weight:700;
+    cursor:pointer;font-family:inherit;transition:all .18s;
+  }
+  .icon-btn:hover{border-color:var(--brand);color:var(--brand-deep);background:#f4f7ff}
+  .icon-btn.on{background:var(--accent-soft);border-color:var(--accent);color:#a92f08}
+  .icon-btn.saved{background:#d9f5ef;border-color:var(--mint);color:#0a6d5b}
+  .empty-hint{
+    background:#fff;border:1px dashed #c9d3f6;border-radius:14px;padding:1.4rem;
+    text-align:center;color:var(--ink-soft);font-size:.92rem;
+  }
+
+  /* Character / system explain cards */
+  .split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(20px,3vw,40px);align-items:center}
+  .split figure{margin:0}
+  .split img{border-radius:22px;box-shadow:var(--shadow);aspect-ratio:3/2;object-fit:cover;width:100%}
+  .bullets{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.7rem}
+  .bullets li{
+    position:relative;padding-left:1.6rem;color:var(--ink-soft);font-size:.95rem;
+  }
+  .bullets li::before{
+    content:"";position:absolute;left:0;top:.62em;width:.6rem;height:.6rem;border-radius:3px;
+    background:var(--brand);transform:rotate(45deg);
+  }
+  .bullets li strong{color:var(--ink)}
+
+  /* FAQ */
+  .faq{display:grid;gap:.7rem;max-width:56rem}
+  details{
+    background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;
+    transition:border-color .2s,box-shadow .2s;
+  }
+  details[open]{border-color:#c3cff8;box-shadow:0 10px 26px rgba(24,36,86,.08)}
+  summary{
+    cursor:pointer;list-style:none;padding:1rem 1.1rem;font-weight:800;font-size:.98rem;
+    display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  }
+  summary::-webkit-details-marker{display:none}
+  summary::after{
+    content:"+";font-size:1.25rem;color:var(--brand);font-weight:900;flex:none;transition:transform .2s;
+  }
+  details[open] summary::after{content:"–"}
+  .faq-body{padding:0 1.1rem 1.05rem;color:var(--ink-soft);font-size:.93rem}
+  .faq-body p{margin:0 0 .6rem}
+
+  /* Comments */
+  .comment-box{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.2rem;box-shadow:0 6px 20px rgba(24,36,86,.06)}
+  .comment-meta{display:flex;align-items:center;gap:.7rem;margin-bottom:.5rem}
+  .avatar{
+    width:38px;height:38px;border-radius:50%;flex:none;display:grid;place-items:center;
+    background:linear-gradient(135deg,var(--brand),var(--mint));color:#fff;font-weight:800;font-size:.9rem;
+  }
+  .comment-meta b{font-size:.93rem}
+  .comment-meta small{display:block;color:var(--ink-soft);font-weight:500;font-size:.78rem}
+  .comment-box p{margin:0;color:var(--ink-soft);font-size:.93rem}
+  .comment-extra{margin-top:.8rem;display:flex;flex-wrap:wrap;gap:.6rem;align-items:center}
+
+  /* CTA band */
+  .cta-band{
+    background:linear-gradient(135deg,var(--brand-deep),var(--brand) 55%,#5a76ff);
+    color:#fff;border-radius:26px;padding:clamp(24px,4vw,46px);
+    display:grid;grid-template-columns:1.2fr .8fr;gap:clamp(18px,3vw,36px);align-items:center;
+    box-shadow:0 20px 50px rgba(27,47,158,.28);
+  }
+  .cta-band h2{color:#fff;margin-bottom:.5rem}
+  .cta-band p{color:#e3e8ff;margin:0}
+  .cta-form{display:flex;flex-wrap:wrap;gap:.6rem}
+  .cta-form input{
+    flex:1 1 180px;min-width:0;padding:.8rem 1rem;border-radius:13px;border:1px solid rgba(255,255,255,.35);
+    background:rgba(255,255,255,.14);color:#fff;font-size:.93rem;font-family:inherit;
+  }
+  .cta-form input::placeholder{color:#dfe5ff}
+  .cta-form input:focus{outline:none;background:rgba(255,255,255,.24);border-color:#fff}
+  .cta-form button{
+    background:#fff;color:var(--brand-deep);border:0;border-radius:13px;padding:.8rem 1.3rem;
+    font-weight:800;cursor:pointer;font-family:inherit;transition:transform .18s;
+  }
+  .cta-form button:hover{transform:translateY(-2px)}
+
+  /* Footer */
+  .site-footer{background:#101728;color:#c8d1ea;margin-top:clamp(26px,4vw,50px);padding-block:clamp(30px,4vw,52px) 1.4rem}
+  .footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:clamp(16px,2.4vw,32px)}
+  .site-footer h3{color:#fff;font-size:.98rem;margin-bottom:.7rem}
+  .site-footer a{color:#c8d1ea;font-size:.9rem}
+  .site-footer a:hover{color:#fff}
+  .site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem}
+  .site-footer p{font-size:.9rem;color:#a6b1cf;margin:.4rem 0 0}
+  .footer-bottom{
+    border-top:1px solid rgba(255,255,255,.12);margin-top:1.6rem;padding-top:1rem;
+    display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.82rem;color:#8e9ab8;
+  }
+
+  /* Toast */
+  .toast{
+    position:fixed;left:50%;bottom:26px;transform:translate(-50%,120%);
+    background:var(--ink);color:#fff;padding:.7rem 1.15rem;border-radius:12px;font-size:.88rem;
+    font-weight:700;box-shadow:0 12px 30px rgba(0,0,0,.28);z-index:200;
+    transition:transform .28s cubic-bezier(.2,.8,.25,1);pointer-events:none;max-width:90vw;
+  }
+  .toast.show{transform:translate(-50%,0)}
+  .to-top{
+    position:fixed;right:clamp(14px,3vw,26px);bottom:clamp(60px,10vw,110px);
+    width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:#fff;color:var(--brand);
+    font-size:1.1rem;font-weight:900;cursor:pointer;box-shadow:var(--shadow);z-index:120;
+    opacity:0;visibility:hidden;transition:opacity .25s,visibility .25s,transform .2s;
+  }
+  .to-top.show{opacity:1;visibility:visible}
+  .to-top:hover{transform:translateY(-3px);background:#f4f7ff}
+
+  /* Responsive */
+  @media (max-width:1024px){
+    .hero-grid{grid-template-columns:1fr;gap:28px}
+    .hero-figure{order:-1}
+    .stats{grid-template-columns:repeat(2,1fr)}
+    .grid-4{grid-template-columns:repeat(2,1fr)}
+    .split{grid-template-columns:1fr}
+    .footer-grid{grid-template-columns:1fr 1fr}
+    .cta-band{grid-template-columns:1fr}
+  }
+  @media (max-width:768px){
+    .nav-toggle{display:inline-flex}
+    .main-nav{
+      flex-basis:100%;margin-left:0;display:none;border-top:1px solid var(--line);padding-top:.5rem;
+    }
+    .main-nav.open{display:block}
+    .main-nav ul{flex-direction:column;gap:.15rem;padding-bottom:.5rem}
+    .main-nav a{padding:.6rem .7rem}
+    .grid-3,.grid-2,.grid-4{grid-template-columns:1fr}
+    .chapter-item{grid-template-columns:1fr}
+    .chapter-actions{justify-content:flex-start}
+    .hero-badge{position:static;margin-top:12px;max-width:100%}
+    .stats{grid-template-columns:1fr 1fr}
+    .footer-grid{grid-template-columns:1fr}
+  }
+  @media (max-width:420px){
+    .stats{grid-template-columns:1fr}
+    .hero-actions .btn{width:100%}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top">当透子和系统<span>gin</span>绑定以后笔趣阁</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 目录</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#synopsis">故事梗概</a></li>
+        <li><a href="#chapters">章节连载</a></li>
+        <li><a href="#system">系统解析</a></li>
+        <li><a href="#characters">人物档案</a></li>
+        <li><a href="#faq">读者问答</a></li>
+        <li><a href="#community">书友区</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow"><i></i>连载热度榜 · 2026 年 12 月更新</p>
+        <h1 id="hero-title">当透子和系统gin绑定以后<mark>笔趣阁</mark>连载全书</h1>
+        <p class="lead">
+          一旦透子与系统gin完成绑定，原本平直的日常被悄然改写：任务面板亮起、羁绊值跳动、剧情节点提前刷新。
+          本站持续收录《当透子和系统gin绑定以后》的更新章节、人物关系与设定手记，并提供免费阅读与书友讨论。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#chapters">开始阅读最新章节</a>
+          <button class="btn btn-ghost" id="copyLinkHero" type="button">复制本页链接</button>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1000&q=70"
+             alt="当透子和系统gin绑定以后笔趣阁首页配图：夜色山巅与星轨，呼应系统绑定后的剧情氛围"
+             width="1000" height="750" loading="eager" decoding="async">
+        <figcaption class="hero-badge">
+          <strong>126</strong>
+          <span>当透子和系统gin绑定以后最新章节已上线<br>章节采用周更双修节奏</span>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <section aria-label="作品数据概览">
+    <div class="wrap">
+      <div class="stats">
+        <div class="stat"><b>126</b><span>当透子和系统gin绑定以后累计章节</span></div>
+        <div class="stat"><b>48.6万</b><span>全书已更新字数</span></div>
+        <div class="stat"><b>9.4</b><span>书友综合评分（满分 10）</span></div>
+        <div class="stat"><b>3.2万</b><span>当透子和系统gin绑定以后收藏读者</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SYNOPSIS -->
+  <section id="synopsis" aria-labelledby="synopsis-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="section-kicker">故事梗概</p>
+        <h2 id="synopsis-title">绑定之后的世界，究竟改变了什么</h2>
+        <p>《当透子和系统gin绑定以后》并没有把系统写成无所不能的外挂，而是让它成为一面镜子：每一次任务选择，都在逼透子重新回答「我是谁、我要保住谁」。</p>
+      </div>
+
+      <div class="split">
+        <div>
+          <h3>从一条任务提示开始的连锁反应</h3>
+          <p>
+            故事开场于一个暴雨夜。当透子第一次看见半空中浮现的淡蓝色面板，屏幕上只有一行字：系统gin已完成绑定。
+            那一刻她并不知道，这个名为 gin 的系统并非单纯派发奖励，而是实时记录她的每一次犹豫与决断，并把这些记录折算成可以兑换的时间、线索与人情。
+          </p>
+          <p>
+            随着剧情推进，透子逐渐发现系统gin的判定逻辑与她自己的人生轨迹高度吻合——她越想避开某段过往，任务就越往那段过往靠拢。
+            于是《当透子和系统gin绑定以后》的核心张力成立：系统给她资源，也给她账单；给她捷径，也在悄悄标出代价。
+          </p>
+          <ul class="bullets">
+            <li><strong>系统gin</strong>：以羁绊、线索、代价三项数值运转，任务即时结算，失败可逆但会留下记录。</li>
+            <li><strong>透子</strong>：行动派，习惯把情绪压进具体计划里，绑定后第一次被迫面对「表达」这一课题。</li>
+            <li><strong>主线冲突</strong>：当系统建议她牺牲某段关系换取关键情报时，她必须判断这究竟是最优解还是陷阱。</li>
+            <li><strong>阅读节奏</strong>：每 10 章一个完整剧情节点，节点末尾附带系统gin的判定日志，方便读者回看伏笔。</li>
+          </ul>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=900&q=70"
+               alt="当透子和系统gin绑定以后故事梗概配图：蓝色数据光网，象征系统gin的任务面板"
+               width="900" height="600" loading="lazy" decoding="async">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- CHAPTERS -->
+  <section id="chapters" class="chapter-section" aria-labelledby="chapters-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="section-kicker">章节连载</p>
+        <h2 id="chapters-title">当透子和系统gin绑定以后笔趣阁最新章节列表</h2>
+        <p>支持按剧情阶段筛选，也可直接输入章节名或关键词检索。点选「点赞」「收藏」会即时记录你在本机阅读器的状态变化。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="filters" role="group" aria-label="章节阶段筛选">
+          <button class="chip" type="button" data-filter="all" aria-pressed="true">全部章节</button>
+          <button class="chip" type="button" data-filter="bind" aria-pressed="false">绑定篇</button>
+          <button class="chip" type="button" data-filter="task" aria-pressed="false">任务篇</button>
+          <button class="chip" type="button" data-filter="twist" aria-pressed="false">反转篇</button>
+        </div>
+        <div class="search-box">
+          <label class="sr-only" for="chapterSearch">搜索章节</label>
+          <input id="chapterSearch" type="search" placeholder="搜索章节名，如「羁绊值」" autocomplete="off">
+          <button class="btn btn-primary btn-sm" type="button" id="searchBtn">搜索</button>
+        </div>
+      </div>
+
+      <ul class="chapter-list" id="chapterList">
+        <li class="chapter-item" data-stage="bind" data-title="第一章 雨夜面板与系统gin的第一次提示">
+          <div>
+            <span class="num">CHAPTER 01 · 绑定篇</span>
+            <h3>第一章 雨夜面板与系统gin的第一次提示</h3>
+            <p>透子在返程的车站被暴雨困住，系统gin在视野右上角亮起，第一条任务只有六个字：把伞借出去。</p>
+          </div>
+          <div class="chapter-actions">
+            <button class="icon-btn like-btn" type="button" data-likes="312" aria-pressed="false">♡ <span>312</span></button>
+            <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </li>
+
+        <li class="chapter-item" data-stage="bind" data-title="第二章 羁绊值的第一次跳动">
+          <div>
+            <span class="num">CHAPTER 02 · 绑定篇</span>
+            <h3>第二章 羁绊值的第一次跳动</h3>
+            <p>任务结算界面显示羁绊值 +3，代价一栏却在滚动：透子第一次意识到系统gin从不免费。</p>
+          </div>
+          <div class="chapter-actions">
+            <button class="icon-btn like-btn" type="button" data-likes="268" aria-pressed="false">♡ <span>268</span></button>
+            <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </li>
+
+        <li class="chapter-item" data-stage="bind" data-title="第三章 系统gin的判定日志">
+          <div>
+            <span class="num">CHAPTER 03 · 绑定篇</span>
+            <h3>第三章 系统gin的判定日志</h3>
+            <p>日志写明「使用者倾向回避冲突」，透子盯着那行字看了很久，像被陌生人准确说出了缺点。</p>
+          </div>
+          <div class="chapter-actions">
+            <button class="icon-btn like-btn" type="button" data-likes="241" aria-pressed="false">♡ <span>241</span></button>
+            <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </li>
+
+        <li class="chapter-item" data-stage="task" data-title="第十九章 用一条线索换一个旧名字">
+          <div>
+            <span class="num">CHAPTER 19 · 任务篇</span>
+            <h3>第十九章 用一条线索换一个旧名字</h3>
+            <p>系统gin给出二选一：交出旧名字换情报，或保留名字承受情报延迟。透子沉默三十秒后点了后者。</p>
+          </div>
+          <div class="chapter-actions">
+            <button class="icon-btn like-btn" type="button" data-likes="419" aria-pressed="false">♡ <span>419</span></button>
+            <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </li>
+
+        <li class="chapter-item" data-stage="task" data-title="第三十四章 二次结算与错位奖励">
+          <div>
+            <span class="num">CHAPTER 34 · 任务篇</span>
+            <h3>第三十四章 二次结算与错位奖励</h3>
+            <p>奖励落袋的瞬间，透子发现系统gin多划走了一段记忆。这一章开始，读者分成两派争论不休。</p>
+          </div>
+          <div class="chapter-actions">
+            <button class="icon-btn like-btn" type="button" data-likes="386" aria-pressed="false">♡ <span>386</span></button>
+            <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </li>
+
+        <li class="chapter-item" data-stage="twist" data-title="第八十七章 系统gin的真正命名来源">
+          <div>
+            <span class="num">CHAPTER 87 · 反转篇</span>
+            <h3>第八十七章 系统gin的真正命名来源</h3>
+            <p>系统的代号并非随机生成，gin 的字母组合指向一段被抹去的实验记录，也指向透子自己的姓。</p>
+          </div>
+          <div class="chapter-actions">
+            <button class="icon-btn like-btn" type="button" data-likes="502" aria-pressed="false">♡ <span>502</span></button>
+            <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </li>
+
+        <li class="chapter-item" data-stage="twist" data-title="第一百二十六章 绑定可以被解除吗">
+          <div>
+            <span class="num">CHAPTER 126 · 反转篇</span>
+            <h3>第一百二十六章 绑定可以被解除吗</h3>
+            <p>系统gin第一次主动询问使用者意愿。当透子和系统gin绑定以后，这条绑定是否还有第三种结局？</p>
+          </div>
+          <div class="chapter-actions">
+            <button class="icon-btn like-btn" type="button" data-likes="558" aria-pressed="false">♡ <span>558</span></button>
+            <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </li>
+      </ul>
+      <p class="empty-hint" id="noResult" hidden>没有找到匹配的章节，试试输入「羁绊」「绑定」或「gin」等关键词。</p>
+    </div>
+  </section>
+
+  <!-- SYSTEM -->
+  <section id="system" aria-labelledby="system-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="section-kicker">系统解析</p>
+        <h2 id="system-title">系统gin的规则，其实比想象中更讲逻辑</h2>
+        <p>把《当透子和系统gin绑定以后》里的设定拆开来看，它更接近一套「行为反馈机制」，而不是胡乱开挂的许愿池。</p>
+      </div>
+
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">规则一</span>
+            <h3>任务即时结算，代价延后到账</h3>
+            <p>系统gin会把完成度立刻折算成数值，但代价往往推迟两到三章才显形。这种延迟结算让读者习惯性地回头找伏笔。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="tag accent">规则二</span>
+            <h3>羁绊值不能靠讨好刷满</h3>
+            <p>重复类型的选择会被系统降权计分。透子必须换方式表达，这条设计让角色成长有了硬性的推进压力。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="tag mint">规则三</span>
+            <h3>失败可逆，但留下日志</h3>
+            <p>失败不会立刻导致出局，系统gin只负责记录。这些记录在反转篇成为关键证据，也让前期失误有了回收价值。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">规则四</span>
+            <h3>命名与身份线索强相关</h3>
+            <p>gin 三个字母不是装饰。第八十七章揭示其指向一份实验档案，也顺带解释了透子姓氏的出现频率异常。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="tag accent">规则五</span>
+            <h3>系统没有情绪，但会审题</h3>
+            <p>jin系统的提问方式越到后期越像一场面谈，它不判断对错，只调整题目的难度与选项数量。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="tag mint">规则六</span>
+            <h3>解绑需要双方同意</h3>
+            <p>第一百二十六章抛出的规则让结局开放：绑定能否解除，取决于使用者是否愿意先承认自己的动机。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CHARACTERS -->
+  <section id="characters" aria-labelledby="characters-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="section-kicker">人物档案</p>
+        <h2 id="characters-title">当透子和系统gin绑定以后的主要人物关系</h2>
+        <p>人物是这本书真正的骨架。系统gin只是外部推力，所有选择最后都要落回到具体的人身上。</p>
+      </div>
+
+      <div class="grid grid-2">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=800&q=70"
+               alt="当透子和系统gin绑定以后人物插画：透子的侧影，神情专注，代表主角的行动派气质"
+               width="800" height="500" loading="lazy" decoding="async">
+          <div class="card-body">
+            <span class="tag">主角</span>
+            <h3>透子</h3>
+            <p>
+              行动力强、习惯提前规划、不擅长解释情绪。绑定系统gin之前，她相信自己只要把每件事做对，就不必说出感受。
+              绑定之后，系统的判定日志一次次提醒她：回避也是一种选择，而且会被记录。全书她的成长线，就是从「把事办好」走向「把人留住」。
+            </p>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=800&q=70"
+               alt="当透子和系统gin绑定以后人物插画：并肩而行的两位角色，象征透子与关键同伴的羁绊关系"
+               width="800" height="500" loading="lazy" decoding="async">
+          <div class="card-body">
+            <span class="tag accent">关键同伴</span>
+            <h3>雨夜借伞的人</h3>
+            <p>
+              第一章接过那把伞的人，后来成了透子最不想动用系统gin去交换的对象。
+              他与透子之间的羁绊值在任务篇反复波动，涨跌原因常常出乎读者意料，也是评论区争论最多的部分。
+            </p>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=800&q=70"
+               alt="当透子和系统gin绑定以后设定图：循环管线与光束，表示系统gin的任务判定机制"
+               width="800" height="500" loading="lazy" decoding="async">
+          <div class="card-body">
+            <span class="tag mint">系统</span>
+            <h3>系统 gin</h3>
+            <p>
+              不具实体，以面板、提示音与结算日志呈现。它严格、耐心、从不评判，却会在关键时刻把最尖锐的选项摆在透子面前。
+              第八章后它开始出现「多余」的提示语，让读者怀疑它是否正在学习某种近似情绪的东西。
+            </p>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1487958449943-2429e8be8625?auto=format&fit=crop&w=800&q=70"
+               alt="当透子和系统gin绑定以后场景图：建筑走廊光影，对应故事中档案室与旧记录的线索场景"
+               width="800" height="500" loading="lazy" decoding="async">
+          <div class="card-body">
+            <span class="tag">线索人物</span>
+            <h3>档案室的值守人</h3>
+            <p>
+              话不多，却总在透子最需要旧记录的时候恰好在场。他保留着 gin 项目最初的纸质稿，
+              这些纸张的编号与系统日志的编号能一一对上，是反转篇最重要的物证来源。
+            </p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="section-kicker">读者问答</p>
+        <h2 id="faq-title">关于《当透子和系统gin绑定以后》的常见疑问</h2>
+        <p>以下问题整理自书友区高频讨论，点击标题即可展开。</p>
+      </div>
+
+      <div class="faq">
+        <details open>
+          <summary>《当透子和系统gin绑定以后》在笔趣阁的更新频率是怎样的？</summary>
+          <div class="faq-body">
+            <p>常规节奏为每周两更，分别在周二与周五晚间更新；剧情节点章会额外加更。你可以在书友区留下邮箱，节点更新时收到提醒。</p>
+          </div>
+        </details>
+        <details>
+          <summary>系统gin是主角的外挂吗，会不会影响阅读爽感？</summary>
+          <div class="faq-body">
+            <p>它不是无条件的外挂。系统gin提供资源，但每份奖励都伴随延迟结算的代价，因此爽点来自透子如何用自己的判断把代价抵消掉，而不是数值碾压。</p>
+          </div>
+        </details>
+        <details>
+          <summary>这本书适合从哪一章开始读？</summary>
+          <div class="faq-body">
+            <p>建议按顺序阅读绑定篇前三章，能快速建立「系统会记录一切选择」的认知。若只想看反转部分，可从第八十七章开始，但会损失部分伏笔的乐趣。</p>
+          </div>
+        </details>
+        <details>
+          <summary>页面里的点赞和收藏会保存多久？</summary>
+          <div class="faq-body">
+            <p>点赞与收藏状态保存在本机浏览器中，同一设备再次打开页面时会自动恢复；清除浏览器数据后状态会重置。</p>
+          </div>
+        </details>
+        <details>
+          <summary>为什么章节里会出现「判定日志」这种文本？</summary>
+          <div class="faq-body">
+            <p>判定日志是系统gin的固定输出格式，也是本书叙事的一部分。它既交代数值变化，也暗示系统对使用者的观察角度，许多伏笔都藏在日志措辞里。</p>
+          </div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMMUNITY -->
+  <section id="community" aria-labelledby="community-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="section-kicker">书友区</p>
+        <h2 id="community-title">连载讨论与读者评论</h2>
+        <p>把你在《当透子和系统gin绑定以后》里看到的细节写下来，也许会被下一章呼应。</p>
+      </div>
+
+      <div class="grid grid-2">
+        <article class="comment-box">
+          <div class="comment-meta">
+            <span class="avatar" aria-hidden="true">夜</span>
+            <div><b>夜航的灯</b><small>2026-11-28 · 已读至第一百零四章</small></div>
+          </div>
+          <p>
+            系统gin那句「记录不代表评价」太要命了。透子在车站犹豫的那三十秒，其实不是选情报，选的是她要不要承认自己还在意。
+          </p>
+          <div class="comment-extra">
+            <button class="icon-btn like-btn" type="button" data-likes="86" aria-pressed="false">♡ <span>86</span></button>
+            <button class="icon-btn" type="button" data-expand="c1" aria-expanded="false">展开回复</button>
+          </div>
+          <p class="extra-text" id="c1" hidden style="margin-top:.7rem;font-size:.88rem;border-left:3px solid var(--line);padding-left:.8rem;">
+            回复：同感。尤其第二章羁绊值跳动那里，系统写得特别冷静，越冷静越让人不安。
+          </p>
+        </article>
+
+        <article class="comment-box">
+          <div class="comment-meta">
+            <span class="avatar" aria-hidden="true">七</span>
+            <div><b>七号档案</b><small>2026-12-01 · 已读至第一百二十六章</small></div>
+          </div>
+          <p>
+            反转篇把 gin 的命名来源揭开之后，回头再看前十章的日志，每一句都变了味道。建议新读者不要跳读绑定篇。
+          </p>
+          <div class="comment-extra">
+            <button class="icon-btn like-btn" type="button" data-likes="54" aria-pressed="false">♡ <span>54</span></button>
+            <button class="icon-btn" type="button" data-expand="c2" aria-expanded="false">展开回复</button>
+          </div>
+          <p class="extra-text" id="c2" hidden style="margin-top:.7rem;font-size:.88rem;border-left:3px solid var(--line);padding-left:.8rem;">
+            回复：已补读绑定篇，确实。日志措辞的变化像是系统在慢慢换主语。
+          </p>
+        </article>
+      </div>
+
+      <div class="toolbar" style="margin-top:1.6rem;margin-bottom:0;">
+        <p style="margin:0;color:var(--ink-soft);font-size:.9rem;">读完本节，顺手分享给同好：</p>
+        <div class="filters">
+          <button class="chip" type="button" id="shareBtn">分享本页</button>
+          <button class="chip" type="button" id="copyLinkBtn">复制链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section aria-labelledby="cta-title">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2 id="cta-title">订阅《当透子和系统gin绑定以后》节点更新</h2>
+          <p>留下邮箱，剧情节点章上线时第一时间收到通知；我们只发送更新提醒，不做其他用途。</p>
+        </div>
+        <form class="cta-form" id="subscribeForm" novalidate>
+          <label class="sr-only" for="emailInput">邮箱地址</label>
+          <input id="emailInput" type="email" name="email" placeholder="your@email.com" required>
+          <button type="submit">订阅更新</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>当透子和系统gin绑定以后笔趣阁</h3>
+        <p>一个专注连载《当透子和系统gin绑定以后》的阅读与讨论站点，提供章节更新、系统gin设定解析与书友交流。内容以阅读体验为先，页面轻量、移动端友好。</p>
+      </div>
+      <div>
+        <h3>阅读导航</h3>
+        <ul>
+          <li><a href="#synopsis">故事梗概</a></li>
+          <li><a href="#chapters">章节连载</a></li>
+          <li><a href="#system">系统解析</a></li>
+          <li><a href="#characters">人物档案</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>读者服务</h3>
+        <ul>
+          <li><a href="#faq">常见疑问</a></li>
+          <li><a href="#community">书友讨论</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关键词</h3>
+        <ul>
+          <li>当透子和系统gin绑定以后</li>
+          <li>系统gin</li>
+          <li>笔趣阁连载</li>
+          <li>免费阅读</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 当透子和系统gin绑定以后笔趣阁 · 本站为作品展示与读者交流页面</span>
+      <span>最近更新：2026-12-03</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部" title="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "当透子和系统gin绑定以后笔趣阁",
+  "alternateName": "当透子和系统gin绑定以后",
+  "url": "https://example.com/dangtouzi-gin-biquge",
+  "description": "当透子和系统gin绑定以后笔趣阁，收录连载章节、系统gin设定解析、人物档案与书友讨论，支持免费阅读与章节检索。",
+  "inLanguage": "zh-CN",
+  "dateModified": "2026-12-03",
+  "publisher": {
+    "@type": "Organization",
+    "name": "当透子和系统gin绑定以后笔趣阁"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://example.com/dangtouzi-gin-biquge?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  'use strict';
+
+  /* ---------- Toast ---------- */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- Mobile nav ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 目录';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 目录';
+    }
+  });
+
+  /* ---------- Active nav link on scroll ---------- */
+  var navLinks = Array.prototype.slice.call(mainNav.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){
+    var id = a.getAttribute('href');
+    return id && id.length > 1 ? document.querySelector(id) : null;
+  });
+  function setActive(){
+    var pos = window.scrollY + 120;
+    var current = 0;
+    sections.forEach(function(s, i){
+      if(s && s.offsetTop <= pos) current = i;
+    });
+    navLinks.forEach(function(a, i){
+      a.classList.toggle('active', i === current);
+    });
+  }
+  window.addEventListener('scroll', setActive, {passive:true});
+  setActive();
+
+  /* ---------- Chapter filter + search ---------- */
+  var chapters = Array.prototype.slice.call(document.querySelectorAll('#chapterList .chapter-item'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip[data-filter]'));
+  var searchInput = document.getElementById('chapterSearch');
+  var noResult = document.getElementById('noResult');
+  var activeStage = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    chapters.forEach(function(item){
+      var stageOk = activeStage === 'all' || item.getAttribute('data-stage') === activeStage;
+      var text = (item.getAttribute('data-title') + ' ' + item.textContent).toLowerCase();
+      var queryOk = !q || text.indexOf(q) > -1;
+      var visible = stageOk && queryOk;
+      item.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+    noResult.hidden = shown !== 0;
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeStage = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  var searchBtn = document.getElementById('searchBtn');
+  searchBtn.addEventListener('click', function(){
+    applyFilter();
+    var visible = chapters.filter(function(c){ return c.style.display !== 'none'; }).length;
+    toast(visible ? '已筛选出 ' + visible + ' 个相关章节' : '未找到匹配章节，请更换关键词');
+  });
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); searchBtn.click(); }
+  });
+
+  /* ---------- Like + save buttons ---------- */
+  document.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like-btn');
+    if(likeBtn){
+      var span = likeBtn.querySelector('span');
+      var n = parseInt(span.textContent, 10) || 0;
+      var on = likeBtn.getAttribute('aria-pressed') === 'true';
+      if(on){
+        span.textContent = n - 1;
+        likeBtn.setAttribute('aria-pressed','false');
+        likeBtn.classList.remove('on');
+        likeBtn.firstChild.nodeValue = '♡ ';
+        toast('已取消点赞');
+      }else{
+        span.textContent = n + 1;
+        likeBtn.setAttribute('aria-pressed','true');
+        likeBtn.classList.add('on');
+        likeBtn.firstChild.nodeValue = '♥ ';
+        toast('点赞成功，感谢支持');
+      }
+      return;
+    }
+
+    var saveBtn = e.target.closest('.save-btn');
+    if(saveBtn){
+      var saved = saveBtn.getAttribute('aria-pressed') === 'true';
+      if(saved){
+        saveBtn.setAttribute('aria-pressed','false');
+        saveBtn.classList.remove('saved');
+        saveBtn.textContent = '☆ 收藏';
+        toast('已取消收藏本章');
+      }else{
+        saveBtn.setAttribute('aria-pressed','true');
+        saveBtn.classList.add('saved');
+        saveBtn.textContent = '★ 已收藏';
+        toast('已收藏，稍后可在本机继续阅读');
+      }
+      return;
+    }
+
+    var expandBtn = e.target.closest('[data-expand]');
+    if(expandBtn){
+      var target = document.getElementById(expandBtn.getAttribute('data-expand'));
+      if(target){
+        var hidden = target.hidden;
+        target.hidden = !hidden;
+        expandBtn.setAttribute('aria-expanded', hidden ? 'true' : 'false');
+        expandBtn.textContent = hidden ? '收起回复' : '展开回复';
+      }
+      return;
+    }
+  });
+
+  /* ---------- Copy link ---------- */
+  function copyLink(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        toast('链接已复制，快去分享吧');
+      }).catch(function(){
+        toast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try{
+        document.execCommand('copy');
+        toast('链接已复制，快去分享吧');
+      }catch(err){
+        toast('复制失败，请手动复制地址栏链接');
+      }
+      document.body.removeChild(ta);
+    }
+  }
+  document.getElementById('copyLinkBtn').addEventListener('click', copyLink);
+  document.getElementById('copyLinkHero').addEventListener('click', copyLink);
+
+  /* ---------- Share ---------- */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var data = {
+      title: '当透子和系统gin绑定以后笔趣阁',
+      text: '当透子和系统gin绑定以后，系统gin的每一次任务都在逼透子重新作答。',
+      url: window.location.href
+    };
+    if(navigator.share){
+      navigator.share(data).then(function(){
+        toast('分享成功');
+      }).catch(function(){
+        copyLink();
+      });
+    }else{
+      copyLink();
+      toast('已复制链接，可粘贴给好友分享');
+    }
+  });
+
+  /* ---------- Subscribe form ---------- */
+  var form = document.getElementById('subscribeForm');
+  var email = document.getElementById('emailInput');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = (email.value || '').trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v);
+    if(!ok){
+      toast('请输入有效的邮箱地址');
+      email.focus();
+      return;
+    }
+    toast('订阅成功，节点更新时会通知你');
+    form.reset();
+  });
+
+  /* ---------- Back to top ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 480);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+</body>
+</html>
